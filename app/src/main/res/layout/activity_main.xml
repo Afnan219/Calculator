@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <TextView
+        android:id="@+id/txtDisplay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:paddingStart="@dimen/display_padding"
+        android:paddingEnd="@dimen/display_padding"
+        android:text="0"
+        android:textSize="@dimen/display_text_size"
+        android:textColor="@color/white"
+        android:gravity="end|center_vertical"
+        android:maxLines="1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.28"/>
+
+    <GridLayout
+        android:id="@+id/gridButtons"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:rowCount="5"
+        android:columnCount="4"
+        android:useDefaultMargins="true"
+        app:layout_constraintTop_toBottomOf="@id/txtDisplay"
+        app:layout_constraintBottom_toTopOf="@id/txtCredit"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:padding="@dimen/grid_padding">
+
+        <Button android:id="@+id/btnClear" style="@style/CalcFunctionButton" android:text="@string/label_clear"/>
+        <Button android:id="@+id/btnSign" style="@style/CalcFunctionButton" android:text="@string/label_sign"/>
+        <Button android:id="@+id/btnSqrt" style="@style/CalcFunctionButton" android:text="@string/label_sqrt"/>
+        <Button android:id="@+id/btnDivide" style="@style/CalcOperatorButton" android:text="@string/label_divide"/>
+
+        <Button android:id="@+id/btn7" style="@style/CalcNumberButton" android:text="@string/label_7"/>
+        <Button android:id="@+id/btn8" style="@style/CalcNumberButton" android:text="@string/label_8"/>
+        <Button android:id="@+id/btn9" style="@style/CalcNumberButton" android:text="@string/label_9"/>
+        <Button android:id="@+id/btnMultiply" style="@style/CalcOperatorButton" android:text="@string/label_multiply"/>
+
+        <Button android:id="@+id/btn4" style="@style/CalcNumberButton" android:text="@string/label_4"/>
+        <Button android:id="@+id/btn5" style="@style/CalcNumberButton" android:text="@string/label_5"/>
+        <Button android:id="@+id/btn6" style="@style/CalcNumberButton" android:text="@string/label_6"/>
+        <Button android:id="@+id/btnSubtract" style="@style/CalcOperatorButton" android:text="@string/label_subtract"/>
+
+        <Button android:id="@+id/btn1" style="@style/CalcNumberButton" android:text="@string/label_1"/>
+        <Button android:id="@+id/btn2" style="@style/CalcNumberButton" android:text="@string/label_2"/>
+        <Button android:id="@+id/btn3" style="@style/CalcNumberButton" android:text="@string/label_3"/>
+        <Button android:id="@+id/btnAdd" style="@style/CalcOperatorButton" android:text="@string/label_add"/>
+
+        <Button android:id="@+id/btn0" style="@style/CalcNumberButton" android:text="@string/label_0" android:layout_columnSpan="2"/>
+        <Button android:id="@+id/btnDot" style="@style/CalcNumberButton" android:text="@string/label_dot"/>
+        <Button android:id="@+id/btnBack" style="@style/CalcSpecialButton" android:text="@string/label_back"/>
+        <Button android:id="@+id/btnEquals" style="@style/CalcEqualsButton" android:text="@string/label_equals"/>
+
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/txtCredit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/label_credit"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:alpha="0.8"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#000000</color>
+    <color name="number_button_bg">#D9D9D9</color>
+    <color name="function_button_bg">#A6A6A6</color>
+    <color name="operator_button_bg">#FF9500</color>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App theme: turn off Material tinting -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:buttonStyle">@style/CalcButtonBase</item>
+        <item name="materialButtonStyle">@style/CalcButtonBase</item>
+    </style>
+
+    <!-- Base button style -->
+    <style name="CalcButtonBase">
+        <item name="android:layout_width">@dimen/button_size</item>
+        <item name="android:layout_height">@dimen/button_size</item>
+        <item name="android:layout_margin">@dimen/button_margin</item>
+        <item name="android:textSize">@dimen/button_text_size</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:backgroundTint">@null</item>  <!-- prevents purple tint -->
+        <item name="android:background">@drawable/btn_circle_number</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Number buttons (light gray) -->
+    <style name="CalcNumberButton" parent="CalcButtonBase">
+        <item name="android:background">@drawable/btn_circle_number</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Function buttons (medium gray) -->
+    <style name="CalcFunctionButton" parent="CalcButtonBase">
+        <item name="android:background">@drawable/btn_circle_function</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Operator buttons (orange) -->
+    <style name="CalcOperatorButton" parent="CalcButtonBase">
+        <item name="android:background">@drawable/btn_circle_operator</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Equals and special -->
+    <style name="CalcEqualsButton" parent="CalcOperatorButton" />
+    <style name="CalcSpecialButton" parent="CalcFunctionButton" />
+</resources>
